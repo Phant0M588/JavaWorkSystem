@@ -1,0 +1,7 @@
+services:
+  chat:
+    build: .
+    container_name: chat
+    ports:
+      - "5000:5000"
+    restart: unless-stopped
